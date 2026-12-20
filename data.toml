@@ -9,10 +9,24 @@ share = true
 gtag_id = "G-DDQ9JDNS7E"
 base_url = "https://thevahidal.github.io"
 
+theme_toggle = true
+footer_text = "Vahid Al. Building small things."
+
+[[footer_links]]
+title = "GitHub"
+url = "https://github.com/thevahidal"
+
 [content]
 pages = "content"
-blog = "content/blog"
-blog_url = "blog"
+
+[[collections]]
+name = "Blog"
+folder = "content/blog"
+url = "blog"
+sort = "-date"
+per_page = 10
+filters = ["tags"]
+search = ["title", "description", "tags"]
 
 [[socials]]
 title = "GitHub"
@@ -22,6 +36,10 @@ url = "https://github.com/thevahidal"
 title = "LinkedIn"
 icon = "linkedin"
 url = "https://www.linkedin.com/in/thevahidal/"
+[[socials]]
+title = "Email"
+icon = "gmail"
+url = "mailto:vahid.alavifard@gmail.com"
 [[socials]]
 title = "X"
 icon = "x"
